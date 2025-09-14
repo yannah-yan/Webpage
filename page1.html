@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us - Climate Calls</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 20px;
+      background: linear-gradient(135deg, #a6dcef 0%, #e0f3fa 100%);
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      color: #2c4a24;
+    }
+
+    .container {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .contacts {
+      width: 100%;
+      height: 60px;
+      border: 2px solid #6ca56c;
+      background-color: #c9e5c9;
+      margin-bottom: 22px;
+      line-height: 60px;
+      font-weight: 700;
+      padding: 0 20px;
+      box-sizing: border-box;
+      border-radius: 15px;
+      color: #2b582b;
+      box-shadow: 0 4px 12px rgba(108,165,108, 0.35);
+      display: flex;
+      align-items: center;
+      font-size: 1.25rem;
+      font-family: 'Fredoka One', cursive;
+      user-select: none;
+    }
+
+    .contacts .title {
+      flex-shrink: 0;
+    }
+
+    .contacts .phone {
+      margin-left: 18px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      white-space: nowrap;
+    }
+
+    .left {
+      width: 220px;
+      float: left;
+      border: 2px solid #83b583;
+      background-color: #d6eed6;
+      padding: 18px;
+      min-height: 420px;
+      box-sizing: border-box;
+      text-align: center;
+      border-radius: 18px;
+      box-shadow: 0 6px 16px rgba(131,181,131, 0.45);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .left:hover {
+      box-shadow: 0 10px 30px rgba(131,181,131, 0.7);
+    }
+
+    .left img {
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+      border: 2px solid #6ca56c;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 14px rgba(108,165,108, 0.65);
+      object-fit: cover;
+    }
+
+    .left p strong {
+      font-size: 1.3rem;
+      color: #2b582b;
+      font-family: 'Fredoka One', cursive;
+    }
+
+    .left p {
+      font-size: 15px;
+      margin-top: 10px;
+      line-height: 1.5;
+      color: #366436;
+    }
+
+    .right {
+      width: 220px;
+      float: right;
+      border: 2px solid #83b583;
+      background-color: #d6eed6;
+      padding: 18px;
+      min-height: 420px;
+      box-sizing: border-box;
+      text-align: center;
+      border-radius: 18px;
+      box-shadow: 0 6px 16px rgba(131,181,131, 0.45);
+      color: #2b582b;
+      font-weight: 600;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      overflow-wrap: break-word;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .right:hover {
+      box-shadow: 0 10px 30px rgba(131,181,131, 0.7);
+    }
+
+    .right p {
+      margin-bottom: 18px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .right a {
+      color: #2b582b;
+      text-decoration: none;
+      font-weight: 700;
+      display: inline-block;
+      margin: 10px 0;
+      transition: color 0.3s ease;
+      font-size: 15px;
+      word-wrap: break-word;
+      font-family: 'Fredoka One', cursive;
+    }
+
+    .right a:hover {
+      text-decoration: underline;
+      color: #76b776;
+    }
+
+    .summary {
+      margin: 0 240px;
+      border: 2px solid #83b583;
+      background-color: #d6eed6;
+      min-height: 420px;
+      padding: 25px 30px;
+      overflow-y: auto;
+      box-sizing: border-box;
+      font-size: 16px;
+      line-height: 1.6;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(131,181,131, 0.5);
+      color: #2c4a24;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      user-select: text;
+    }
+
+    .moreinfo {
+      clear: both;
+      border: 2px solid #6ca56c;
+      background-color: #c9e5c9;
+      padding: 22px 25px;
+      margin-top: 28px;
+      text-align: center;
+      font-weight: 700;
+      border-radius: 18px;
+      color: #2b582b;
+      box-shadow: 0 5px 15px rgba(108,165,108, 0.35);
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.1rem;
+      user-select: none;
+    }
+
+    .moreinfo a {
+      color: #2b582b;
+      text-decoration: none;
+      font-weight: 700;
+      margin: 0 10px;
+      transition: color 0.3s ease;
+    }
+
+    .moreinfo a:hover {
+      text-decoration: underline;
+      color: #76b776;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .left, .right {
+        width: 45%;
+        min-height: auto;
+        margin-bottom: 20px;
+        float: none;
+        display: inline-block;
+        vertical-align: top;
+      }
+
+      .summary {
+        margin: 0;
+        margin-top: 20px;
+        min-height: auto;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .left, .right {
+        width: 100%;
+        padding: 15px;
+      }
+
+      .summary {
+        margin: 0;
+        padding: 20px;
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <div class="contacts">
+      <span class="title">CONTACTS:</span>
+      <span class="phone">Phone number: 09101125732</span>
+    </div>
+
+    <div class="left">
+      <img src="yaz.png" alt="Yannah Simone D. Rodrigo" />
+      <p><strong>Yannah Simone D. Rodrigo</strong></p>
+      <p>Climate Action Advocate, I'm passionate about sustainability and education about the climate.</p>
+    </div>
+
+    <div class="right">
+      <p>Contact me on social media:</p>
+      <a href="https://www.facebook.com/yans.yumi.31" target="_blank" rel="noopener noreferrer">Facebook</a><br />
+      <a href="https://www.instagram.com/yans.rodrigo?igsh=Yzg1cWg5ZDg0MGw3" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+
+    <div class="summary">
+      <p>Hi everyone! I'm Yannah Simone D. Rodrigo, a passionate advocate for climate action. I'm committed to making a positive impact and I'm here to help educate people about what's happening to our world and what we can do to prevent global warming/climate change.</p>
+      <p>I am really passionate about climate action and sustainability. I want to inspire others to join me in making a positive impact on the environment. Let's work together for a greener future.</p>
+      <p>We started small as a simple group of friends discussing some things that matter to us. Climate change, sustainability, and the future of our planet has always been top of mind. As we expressed our worries and ideas, it quickly became obvious that we were not alone. There were others who, like us, felt the same and together we could act.</p>
+      <p>We have grown since then, but the mission is still the same - we are about awareness, and action. We believe one tiny step matters, so all of us working together can make a much bigger impact. We are not experts, we are just a group of people who care, and want to do our bit to help the fight against climate change.</p>
+    </div>
+
+    <div class="moreinfo">
+      More info: 
+      <a href="https://science.nasa.gov/climate-change/" target="_blank" rel="noopener noreferrer">NASA</a>, 
+      <a href="https://climatekids.nasa.gov/kids-guide-to-climate-change/" target="_blank" rel="noopener noreferrer">CLIMATE KIDS</a>, 
+      <a href="https://climate.nasa.gov/interactives/climate-time-machine/?intent=021" target="_blank" rel="noopener noreferrer">NASA Interactive</a>
+      <br /><br />
+      Location: Philippine Science High School - Southern Mindanao Campus
+    </div>
+
+  </div>
+</body>
+</html>
